@@ -27,6 +27,36 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+message-board 0.3.11 (2026-12-11)
+=================================
+
+New features
+------------
+
+-  (`#655 <https://github.com/kevinbowen777/message-board/655>`_): Upgrade Django to 6.1.4
+
+-  (`#655 <https://github.com/kevinbowen777/message-board/655>`_): Add support for Python 3.15
+
+
+Security updated
+----------------
+
+- : Update django-allauth to 65.23.0
+
+-  (`#651 <https://github.com/kevinbowen777/message-board/651>`_): Rewrite GitHub actions with zizmor remediation
+
+
+Contributor-facing changes
+--------------------------
+
+- : Update coverage to 7.18.0
+
+- : Update djlint to 1.54.2
+
+- : Update gunicorn to 27.0.1
+
+-  (`#650 <https://github.com/kevinbowen777/message-board/650>`_): Upgrade BitBucket remote repo URL
+
 message-board 0.3.10 (2026-11-11)
 =================================
 
